@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact | Arrowz</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Arrowz home">
+      <img class="brand-logo" src="logo.svg" alt="" aria-hidden="true">
+      <span>Arrowz</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="index.html#platform">Platform</a>
+      <a href="index.html#product">Product</a>
+      <a href="index.html#services">Services</a>
+      <a href="index.html#about">About</a>
+      <a href="index.html#workflow">Workflow</a>
+      <a href="index.html#proof">Proof</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="header-action" href="contact.html">Demo</a>
+  </header>
+
+  <main class="contact-page">
+    <section class="contact-hero">
+      <div>
+        <p class="eyebrow">Book a demo</p>
+        <h1>See how Arrowz validates real security risk.</h1>
+        <p>Tell us what you want to test. The Arrowz team will follow up with a focused walkthrough for your applications, APIs, cloud assets, or external attack surface.</p>
+      </div>
+      <aside class="contact-details" aria-label="Contact details">
+        <strong>Demo request</strong>
+        <span>Response window: 1-2 business days</span>
+        <span>Best for: security, engineering, and risk teams</span>
+        <span>Format: product walkthrough and scope discussion</span>
+      </aside>
+    </section>
+
+    <section class="contact-layout">
+      <form class="contact-form contact-form-large">
+        <label>
+          Full name
+          <input type="text" placeholder="Your name" required>
+        </label>
+        <label>
+          Work email
+          <input type="email" placeholder="security@company.com" required>
+        </label>
+        <label>
+          Company
+          <input type="text" placeholder="Company name" required>
+        </label>
+        <label>
+          Demo interest
+          <select required>
+            <option value="">Select interest</option>
+            <option>Product demo</option>
+            <option>Continuous penetration testing</option>
+            <option>Application security review</option>
+            <option>Cloud exposure assessment</option>
+          </select>
+        </label>
+        <label class="full-span">
+          Message
+          <textarea placeholder="Share your testing scope, timeline, or security goals." required></textarea>
+        </label>
+        <button type="submit">Submit demo request</button>
+        <p class="form-note" role="status" aria-live="polite"></p>
+      </form>
+
+      <div class="contact-panel">
+        <h2>What to expect</h2>
+        <ul>
+          <li>A short discovery review of your security testing goals.</li>
+          <li>A walkthrough of product features and service options.</li>
+          <li>Recommended next steps for scoping a controlled assessment.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Arrowz. All rights reserved.</span>
+    <nav aria-label="Footer navigation">
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

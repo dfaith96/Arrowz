@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Arrowz | Autonomous Offensive Security</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#top" aria-label="Arrowz home">
+      <img class="brand-logo" src="logo.svg" alt="" aria-hidden="true">
+      <span>Arrowz</span>
+    </a>
+    <nav class="main-nav" aria-label="Primary navigation">
+      <a href="#platform">Platform</a>
+      <a href="#product">Product</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#workflow">Workflow</a>
+      <a href="#proof">Proof</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="header-action" href="contact.html">Demo</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">Autonomous offensive security</p>
+        <h1>Arrowz finds exploitable paths before attackers do.</h1>
+        <p class="hero-lede">
+          Arrowz is an AI security operator for continuous penetration testing, exploit validation, and attack-path discovery across modern web applications and exposed infrastructure.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-button" href="contact.html">Book demo</a>
+          <a class="secondary-button" href="#platform">Explore platform</a>
+        </div>
+        <dl class="hero-metrics" aria-label="Platform highlights">
+          <div>
+            <dt>24/7</dt>
+            <dd>autonomous testing</dd>
+          </div>
+          <div>
+            <dt>AI</dt>
+            <dd>guided exploit chains</dd>
+          </div>
+          <div>
+            <dt>Proof</dt>
+            <dd>validated findings</dd>
+          </div>
+        </dl>
+      </div>
+
+      <div class="command-visual" aria-label="Arrowz operations dashboard preview">
+        <div class="visual-toolbar">
+          <span></span>
+          <span></span>
+          <span></span>
+          <strong>Arrowz Ops</strong>
+        </div>
+        <div class="target-map">
+          <div class="route-line route-one"></div>
+          <div class="route-line route-two"></div>
+          <button class="node node-entry" aria-label="Entry point">01</button>
+          <button class="node node-auth" aria-label="Auth weakness">02</button>
+          <button class="node node-data" aria-label="Data exposure">03</button>
+          <button class="node node-admin" aria-label="Admin path">04</button>
+        </div>
+        <div class="finding-list">
+          <article>
+            <span class="severity critical">Critical</span>
+            <h2>Privilege escalation chain</h2>
+            <p>Validated path from low-privilege session to admin controls.</p>
+          </article>
+          <article>
+            <span class="severity high">High</span>
+            <h2>Logic flaw confirmed</h2>
+            <p>Business workflow bypass discovered and reproduced.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="audience-band" aria-label="Security teams served">
+      <article>
+        <svg class="audience-illustration" viewBox="0 0 160 92" role="img" aria-label="Application security illustration">
+          <rect x="18" y="16" width="124" height="60" rx="8"></rect>
+          <path d="M18 32h124"></path>
+          <circle cx="34" cy="24" r="3"></circle>
+          <circle cx="46" cy="24" r="3"></circle>
+          <path d="M48 56l18 12 34-34"></path>
+          <path d="M104 54h22"></path>
+          <path d="M104 64h14"></path>
+        </svg>
+        <h2>Application security</h2>
+        <p>Continuously test web apps and APIs for exploitable flaws, broken access controls, and risky business logic before release.</p>
+      </article>
+      <article>
+        <svg class="audience-illustration" viewBox="0 0 160 92" role="img" aria-label="Cloud security illustration">
+          <path d="M48 66h68a22 22 0 0 0 2-44 30 30 0 0 0-56-4 24 24 0 0 0-14 48z"></path>
+          <path d="M80 42v22"></path>
+          <path d="M56 68v12"></path>
+          <path d="M104 68v12"></path>
+          <circle cx="80" cy="36" r="8"></circle>
+          <path d="M72 80h16"></path>
+          <path d="M96 80h16"></path>
+          <path d="M48 80h16"></path>
+        </svg>
+        <h2>Cloud security</h2>
+        <p>Identify exposed services, weak configurations, and attack paths across public cloud environments and internet-facing assets.</p>
+      </article>
+      <article>
+        <svg class="audience-illustration" viewBox="0 0 160 92" role="img" aria-label="Red team illustration">
+          <circle cx="80" cy="46" r="28"></circle>
+          <circle cx="80" cy="46" r="14"></circle>
+          <circle cx="80" cy="46" r="4"></circle>
+          <path d="M80 10v16"></path>
+          <path d="M80 66v16"></path>
+          <path d="M44 46H28"></path>
+          <path d="M132 46h-16"></path>
+          <path d="M105 21l-12 12"></path>
+        </svg>
+        <h2>Red teams</h2>
+        <p>Use autonomous testing to extend reconnaissance, validate exploit chains, and focus human operators on higher-value objectives.</p>
+      </article>
+      <article>
+        <svg class="audience-illustration" viewBox="0 0 160 92" role="img" aria-label="Engineering leadership illustration">
+          <rect x="28" y="18" width="104" height="56" rx="8"></rect>
+          <path d="M44 58l18-16 18 10 28-28"></path>
+          <path d="M44 34h16"></path>
+          <path d="M44 70v10"></path>
+          <path d="M80 74v6"></path>
+          <path d="M116 70v10"></path>
+        </svg>
+        <h2>Engineering leaders</h2>
+        <p>Turn validated security findings into clear ownership, fix guidance, and measurable progress for product and platform teams.</p>
+      </article>
+    </section>
+
+    <section class="section" id="platform">
+      <div class="section-heading">
+        <p class="eyebrow">Platform</p>
+        <h2>AI agents that test like a focused offensive team.</h2>
+        <p>Arrowz turns reconnaissance, exploitation, validation, and reporting into a continuous operating loop for teams that need deeper security signal.</p>
+      </div>
+      <div class="feature-grid">
+        <article class="feature-card">
+          <svg class="feature-illustration" viewBox="0 0 160 100" aria-hidden="true">
+            <path d="M28 74c20-36 52-50 104-46"></path>
+            <path d="M116 18l18 10-16 12"></path>
+            <circle cx="34" cy="72" r="8"></circle>
+            <circle cx="80" cy="42" r="8"></circle>
+            <circle cx="126" cy="30" r="8"></circle>
+          </svg>
+          <span class="icon">↗</span>
+          <h3>Autonomous pentesting</h3>
+          <p>Continuously explores targets, adapts to application behavior, and follows promising paths without waiting for scheduled engagements.</p>
+        </article>
+        <article class="feature-card">
+          <svg class="feature-illustration" viewBox="0 0 160 100" aria-hidden="true">
+            <rect x="34" y="22" width="92" height="56" rx="8"></rect>
+            <path d="M58 52l14 14 34-36"></path>
+            <path d="M46 38h28"></path>
+            <path d="M96 66h18"></path>
+          </svg>
+          <span class="icon">✓</span>
+          <h3>Exploit validation</h3>
+          <p>Prioritizes issues that can be reproduced, reducing noisy scanners and giving teams clear evidence for remediation.</p>
+        </article>
+        <article class="feature-card">
+          <svg class="feature-illustration" viewBox="0 0 160 100" aria-hidden="true">
+            <circle cx="36" cy="50" r="10"></circle>
+            <circle cx="80" cy="28" r="10"></circle>
+            <circle cx="80" cy="72" r="10"></circle>
+            <circle cx="124" cy="50" r="10"></circle>
+            <path d="M46 46l24-12"></path>
+            <path d="M46 54l24 12"></path>
+            <path d="M90 34l24 12"></path>
+            <path d="M90 66l24-12"></path>
+          </svg>
+          <span class="icon">⌁</span>
+          <h3>Attack-path analysis</h3>
+          <p>Connects small weaknesses into meaningful chains so defenders understand how risk compounds across systems.</p>
+        </article>
+        <article class="feature-card">
+          <svg class="feature-illustration" viewBox="0 0 160 100" aria-hidden="true">
+            <path d="M46 18h54l18 18v46H46z"></path>
+            <path d="M100 18v18h18"></path>
+            <path d="M60 48h44"></path>
+            <path d="M60 62h34"></path>
+            <path d="M60 76h22"></path>
+          </svg>
+          <span class="icon">▣</span>
+          <h3>Operator-grade reports</h3>
+          <p>Converts verified findings into concise reproduction steps, business impact, affected assets, and suggested fixes.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="product-section" id="product">
+      <div class="section-heading">
+        <p class="eyebrow">Product Features</p>
+        <h2>Everything needed to run continuous offensive testing.</h2>
+        <p>Arrowz combines autonomous testing, evidence capture, asset context, and remediation workflows in one focused security workspace.</p>
+      </div>
+      <div class="product-grid">
+        <article>
+          <span>01</span>
+          <h3>Attack Surface Monitor</h3>
+          <p>Tracks exposed applications, APIs, domains, and cloud entry points so testing starts from the systems that matter most.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Autonomous Test Runner</h3>
+          <p>Launches controlled security probes, follows application behavior, and adapts testing paths based on live responses.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Exploit Evidence Vault</h3>
+          <p>Stores screenshots, payload details, affected assets, request traces, and reproduction steps for verified findings.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Risk Prioritization</h3>
+          <p>Ranks issues by exploitability, business impact, affected systems, and the likelihood of real-world abuse.</p>
+        </article>
+        <article>
+          <span>05</span>
+          <h3>Remediation Board</h3>
+          <p>Gives engineering teams clean fix guidance, ownership details, status tracking, and retest history.</p>
+        </article>
+        <article>
+          <span>06</span>
+          <h3>Executive Reporting</h3>
+          <p>Summarizes security posture, validated risk, testing coverage, and improvement trends for leadership reviews.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="services-section" id="services">
+      <div class="services-copy">
+        <p class="eyebrow">Services</p>
+        <h2>Security services that turn findings into action.</h2>
+        <p>Use Arrowz as a platform, or pair it with expert-led services for focused testing, validation, and remediation support.</p>
+        <svg class="services-illustration" viewBox="0 0 240 150" role="img" aria-label="Security services workflow illustration">
+          <rect x="28" y="28" width="64" height="42" rx="8"></rect>
+          <rect x="148" y="28" width="64" height="42" rx="8"></rect>
+          <rect x="88" y="90" width="64" height="42" rx="8"></rect>
+          <path d="M92 49h56"></path>
+          <path d="M176 70l-44 20"></path>
+          <path d="M64 70l44 20"></path>
+          <path d="M48 50l12 10 18-22"></path>
+          <circle cx="180" cy="50" r="12"></circle>
+          <path d="M174 50h12"></path>
+          <path d="M180 44v12"></path>
+          <path d="M108 112l10 10 18-24"></path>
+        </svg>
+      </div>
+      <div class="service-list">
+        <article>
+          <h3>Continuous Penetration Testing</h3>
+          <p>Ongoing testing for web apps, APIs, and external assets with recurring evidence-backed reports.</p>
+        </article>
+        <article>
+          <h3>Application Security Review</h3>
+          <p>Focused review of authentication, authorization, sensitive workflows, data exposure, and business logic risk.</p>
+        </article>
+        <article>
+          <h3>Cloud Exposure Assessment</h3>
+          <p>Discovery and validation of risky public services, misconfigurations, weak access paths, and exposed management surfaces.</p>
+        </article>
+        <article>
+          <h3>Remediation Validation</h3>
+          <p>Retesting after fixes to confirm vulnerabilities are closed and attack paths are no longer exploitable.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-copy">
+        <p class="eyebrow">About Arrowz</p>
+        <h2>Arrowz helps teams prove what is actually exploitable.</h2>
+        <p>Arrowz was created for security teams that need deeper answers than traditional vulnerability scans can provide. The platform combines autonomous testing, attack-path discovery, and evidence-backed reporting so organizations can understand real exposure and fix the issues that matter.</p>
+      </div>
+      <div class="about-grid">
+        <article>
+          <span>Mission</span>
+          <h3>Make offensive security continuous.</h3>
+          <p>Arrowz gives teams a way to test applications, APIs, cloud assets, and external systems more often, with clear proof and practical remediation detail.</p>
+        </article>
+        <article>
+          <span>Approach</span>
+          <h3>Validate before reporting.</h3>
+          <p>Every workflow is centered on reproducible evidence, exploitability, affected assets, and the business impact behind each finding.</p>
+        </article>
+        <article>
+          <span>Outcome</span>
+          <h3>Better security decisions.</h3>
+          <p>Security, engineering, and leadership teams get a shared view of risk, ownership, progress, and the next actions required to reduce exposure.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="workflow" id="workflow">
+      <div class="workflow-copy">
+        <p class="eyebrow">Workflow</p>
+        <h2>From surface mapping to remediation-ready proof.</h2>
+        <p>Arrowz is built for security teams that need deeper signal than vulnerability lists. It behaves like a tireless offensive operator, then packages the outcome for engineering action.</p>
+      </div>
+      <div class="steps">
+        <article>
+          <span>01</span>
+          <h3>Scope</h3>
+          <p>Define applications, APIs, cloud assets, and rules of engagement.</p>
+        </article>
+        <article>
+          <span>02</span>
+          <h3>Probe</h3>
+          <p>Map entry points, test controls, and adapt when the environment responds.</p>
+        </article>
+        <article>
+          <span>03</span>
+          <h3>Chain</h3>
+          <p>Combine findings into realistic exploit paths and confirm impact.</p>
+        </article>
+        <article>
+          <span>04</span>
+          <h3>Fix</h3>
+          <p>Deliver evidence, reproduction details, and remediation guidance.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="proof" id="proof">
+      <div>
+        <p class="eyebrow">Proof</p>
+        <h2>Built around validated outcomes.</h2>
+      </div>
+      <div class="proof-grid">
+        <article>
+          <strong>Lower noise</strong>
+          <p>Findings are centered on reproducible exploitation instead of raw scanner output.</p>
+        </article>
+        <article>
+          <strong>Faster cycles</strong>
+          <p>Security coverage runs continuously, helping teams test releases and exposed assets without waiting for point-in-time reviews.</p>
+        </article>
+        <article>
+          <strong>Clear ownership</strong>
+          <p>Reports connect each issue to affected systems, impact, proof, and a practical fix path.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div>
+        <p class="eyebrow">Request access</p>
+        <h2>Put Arrowz on the target list.</h2>
+        <p>Use Arrowz when your team needs continuous offensive testing, stronger exploit proof, and clearer remediation detail.</p>
+      </div>
+      <form class="contact-form">
+        <label>
+          Work email
+          <input type="email" placeholder="security@company.com" required>
+        </label>
+        <label>
+          Testing scope
+          <select required>
+            <option value="">Select scope</option>
+            <option>Web applications</option>
+            <option>APIs</option>
+            <option>Cloud assets</option>
+            <option>Full external attack surface</option>
+          </select>
+        </label>
+        <button type="submit">Request briefing</button>
+        <a class="demo-link" href="contact.html">Open full demo request page</a>
+        <p class="form-note" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <span>&copy; 2026 Arrowz. All rights reserved.</span>
+    <nav aria-label="Footer navigation">
+      <a href="contact.html">Contact</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms &amp; Conditions</a>
+    </nav>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
